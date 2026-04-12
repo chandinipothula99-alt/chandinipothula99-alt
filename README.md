@@ -54,6 +54,8 @@
 
 ### Connect with me
 - Email: chandinipothula99@gmail.com
+- LinkedIn: https://www.linkedin.com/in/chandini-pothula-56420a379
+- GitHub: https://github.com/chandinipothula99-alt
 
 ---
 
