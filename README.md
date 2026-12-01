@@ -1,64 +1,46 @@
 <h1 align="center">Hi, I'm Chandini Devi Sri Navya Pothula 👋</h1>
 
 <p align="center">
-  2nd Year B.Tech IT Student at SRKREC, Bhimavaram &nbsp;|&nbsp; CGPA 9.19
-  <br/>
-  Passionate about Machine Learning, Software Development & building real-world projects
+  3rd Year B.Tech IT Student at SRKREC, Bhimavaram &nbsp;|&nbsp; CGPA 9.08<br/>
+  Aspiring Cybersecurity Professional &nbsp;|&nbsp; Python &amp; Machine Learning
 </p>
 
 ---
 
-### About me
+### 🔐 About me
 
-- Currently pursuing B.Tech in Information Technology at SRKREC, Bhimavaram
-- Interested in **Machine Learning** and love building projects that solve real problems
-- I build projects using Python, Java, HTML & CSS — and AI-assisted development
-- Looking for **internship opportunities** in software development or ML
-- Always learning, always building
+- Building my career in **cybersecurity**
+- Currently learning **Kali Linux**
+- Combining Python and machine learning with security, starting with a phishing and malicious URL detector
+- Looking for **cybersecurity internship** opportunities
 
 ---
 
-### Skills
+### 🚀 Projects
+
+| Project | What it does | Tech | Status |
+|---|---|---|---|
+| **AI Phishing & Malicious URL Detector** | Web app to check whether a pasted link or email looks safe, using ML | Python, ML | 🛠️ In progress |
+| [**Resume Analyzer**](https://github.com/chandinipothula99-alt/resume-analyzer) | Compares a resume with a job description: match score, strengths, gaps, suggestions | Python, Flask, Claude API | ✅ Built |
+| [**AI Excuse Detector** (ML)](https://github.com/chandinipothula99-alt/ai-excuse-detector) | Classifies an excuse as genuine or fake and shows the confidence | Python, scikit-learn, Streamlit | ✅ Built |
+| [**E-Healthcare Services**](https://github.com/chandinipothula99-alt/e-healthcare-services) | Patient login, appointment booking and an admin approval dashboard | Flask, SQLite, HTML, CSS | ✅ Built |
+
+---
+
+### 🧰 Skills
 
 | Area | Technologies |
 |---|---|
-| Programming | Python, Java |
-| Web | HTML, CSS, JavaScript, Bootstrap |
-| Tools | Git, VS Code, AI-assisted development |
-| Concepts | DSA basics, OOP, Problem Solving |
+| Programming | Python, Java, JavaScript |
+| Machine Learning | scikit-learn, pandas, TF-IDF, Logistic Regression |
+| Web | Flask, HTML, CSS, Bootstrap, SQLite |
+| Tools | Git, VS Code, Streamlit |
+| Learning now | Kali Linux, cybersecurity fundamentals |
 
 ---
 
-### Featured projects
+### 📫 Connect
 
-#### Fake Excuse Generator
-> ML-based text generation project that produces realistic excuses using machine learning concepts.  
-> `Python` `Machine Learning`
-
-#### E-Healthcare Services Platform
-> A web-based healthcare interface for service navigation and appointment interaction.  
-> `HTML` `CSS` `JavaScript`
-
-#### Resume Analyzer
-> A Python tool that analyzes resume content and gives feedback on structure and keywords.  
-> `Python` `AI-assisted`
-
----
-
-### Currently working on
-- Strengthening Python and ML fundamentals
-- Building projects with real-world use cases
-- Preparing for internship applications
-
----
-
-### Connect with me
-- Email: chandinipothula99@gmail.com
+- Portfolio: https://chandinipothula99-alt.github.io
 - LinkedIn: https://www.linkedin.com/in/chandini-pothula-56420a379
-- GitHub: https://github.com/chandinipothula99-alt
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chandinipothula99-alt&show_icons=true&hide_border=true&theme=default" />
-</p>
+- Email: chandinipothula99@gmail.com
