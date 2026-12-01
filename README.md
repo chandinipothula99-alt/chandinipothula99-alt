@@ -2,7 +2,7 @@
 
 <p align="center">
   3rd Year B.Tech IT Student at SRKREC, Bhimavaram &nbsp;|&nbsp; CGPA 9.08<br/>
-  Aspiring Cybersecurity Professional &nbsp;|&nbsp; Python &amp; Machine Learning
+  Aspiring Cybersecurity Professional &nbsp;|&nbsp; Full Stack Developer &nbsp;|&nbsp; Python &amp; Machine Learning
 </p>
 
 ---
@@ -10,6 +10,7 @@
 ### 🔐 About me
 
 - Building my career in **cybersecurity**
+- **Full stack developer**: I build web apps with HTML, CSS, JavaScript, Flask and SQLite
 - Currently learning **Kali Linux**
 - Combining Python and machine learning with security, starting with a phishing and malicious URL detector
 - Looking for **cybersecurity internship** opportunities
@@ -33,7 +34,7 @@
 |---|---|
 | Programming | Python, Java, JavaScript |
 | Machine Learning | scikit-learn, pandas, TF-IDF, Logistic Regression |
-| Web | Flask, HTML, CSS, Bootstrap, SQLite |
+| Full Stack Development | **Frontend:** HTML, CSS, JavaScript, Bootstrap<br/>**Backend:** Python, Flask<br/>**Database:** SQLite |
 | Tools | Git, VS Code, Streamlit |
 | Learning now | Kali Linux, cybersecurity fundamentals |
 
